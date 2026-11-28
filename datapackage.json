@@ -1,0 +1,30 @@
+{
+  "name": "youtube-creator-rpm-benchmarks",
+  "title": "YouTube Creator 30-Day Traffic & Niche RPM Benchmarks (2026)",
+  "homepage": "https://rpmpulse.app/methodology/",
+  "version": "2026-11-28",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RPM Pulse Methodology",
+      "path": "https://rpmpulse.app/methodology/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "niche_rpm_benchmarks",
+      "path": "data/niche_rpm_benchmarks.csv",
+      "format": "csv"
+    },
+    {
+      "name": "youtube_channels_benchmark",
+      "path": "data/youtube_channels_benchmark.csv",
+      "format": "csv"
+    }
+  ]
+}
