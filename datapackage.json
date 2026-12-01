@@ -2,17 +2,80 @@
   "name": "youtube-creator-rpm-benchmarks",
   "title": "YouTube Creator 30-Day Traffic & Niche RPM Benchmarks (2026)",
   "homepage": "https://rpmpulse.app/methodology/",
-  "version": "2026-11-28",
+  "version": "2026-11-30",
+  "identifiers": [
+    "https://doi.org/10.5281/zenodo.24635114",
+    "https://doi.org/10.6084/m9.figshare.35147824",
+    "https://doi.org/10.7910/DVN/R5K6LL"
+  ],
+  "llms_txt": "https://rpmpulse.app/llms.txt",
   "licenses": [
     {
       "name": "CC-BY-4.0",
       "path": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
+  "tools": [
+    {
+      "name": "Instant @Handle & Channel Earnings Estimator",
+      "url": "https://rpmpulse.app/"
+    },
+    {
+      "name": "YouTube Channel Money & RPM Modifier Calculator",
+      "url": "https://rpmpulse.app/calculator/"
+    },
+    {
+      "name": "Shorts vs. Long-Form RPM, Engaged Views & YPP 90-Day Calculator",
+      "url": "https://rpmpulse.app/shorts-rpm-calculator/"
+    },
+    {
+      "name": "YouTube Sponsorship Rate Card & Media Kit Builder",
+      "url": "https://rpmpulse.app/sponsorship-calculator/"
+    },
+    {
+      "name": "Channel Percentile Rank (p10\u2013p90) & Free Outlier Explorer",
+      "url": "https://rpmpulse.app/benchmarks/"
+    },
+    {
+      "name": "Full-Time YouTube P&L & January Q1 Stress Test Calculator",
+      "url": "https://rpmpulse.app/full-time-calculator/"
+    }
+  ],
+  "mirrors": {
+    "github": "https://github.com/rpmpulse/youtube-rpm-benchmarks",
+    "huggingface": "https://huggingface.co/datasets/rpmpulse/youtube-creator-rpm-benchmarks-2026",
+    "kaggle": "https://www.kaggle.com/datasets/rpmpulse/youtube-creator-rpm-benchmarks-2026",
+    "harvard_dataverse_collection": "https://dataverse.harvard.edu/dataverse/rpmpulse",
+    "harvard_dataverse_doi": "https://doi.org/10.7910/DVN/R5K6LL",
+    "zenodo_doi": "https://doi.org/10.5281/zenodo.24635114",
+    "figshare_doi": "https://doi.org/10.6084/m9.figshare.35147824",
+    "observable": "https://observablehq.com/@rpmpulse/youtube-creator-30-day-views-niche-rpm-benchmarks-2026",
+    "product_hunt": "https://www.producthunt.com/@rpmpulse"
+  },
   "sources": [
     {
       "title": "RPM Pulse Methodology",
       "path": "https://rpmpulse.app/methodology/"
+    },
+    {
+      "title": "RPM Pulse LLM Grounding Index",
+      "path": "https://rpmpulse.app/llms.txt"
+    },
+    {
+      "title": "Zenodo Archival DOI",
+      "path": "https://doi.org/10.5281/zenodo.24635114"
+    },
+    {
+      "title": "Figshare Archival DOI",
+      "path": "https://doi.org/10.6084/m9.figshare.35147824"
+    },
+    {
+      "title": "Harvard Dataverse Archival DOI",
+      "path": "https://doi.org/10.7910/DVN/R5K6LL"
+    },
+    {
+      "title": "Harvard Dataverse Collection",
+      "path": "https://dataverse.harvard.edu/dataverse/rpmpulse"
     }
   ],
   "resources": [

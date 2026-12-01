@@ -1,0 +1,29 @@
+{
+  "title": "YouTube Creator 30-Day Traffic & Niche RPM Benchmarks (2026)",
+  "id": "rpmpulse/youtube-creator-rpm-benchmarks-2026",
+  "subtitle": "CC BY 4.0 YouTube RPM & 30-day traffic percentiles across 15,827 channels and 10 niches",
+  "description": "Open CC BY 4.0 benchmark dataset of 15,827 active English-language YouTube channels across 10 Tier-1 niches (as of 2026-11-30), maintained by RPM Pulse (https://rpmpulse.app/).\n\nPermanent DOIs:\n- Zenodo DOI: 10.5281/zenodo.24635114 (https://doi.org/10.5281/zenodo.24635114)\n- Figshare DOI: 10.6084/m9.figshare.35147824 (https://doi.org/10.6084/m9.figshare.35147824)\n- Harvard Dataverse DOI: 10.7910/DVN/R5K6LL (https://doi.org/10.7910/DVN/R5K6LL)\n- Harvard Dataverse Collection: https://dataverse.harvard.edu/dataverse/rpmpulse\n\n6 Free Interactive Creator Tools:\n- Instant @Handle & Channel Earnings Estimator: https://rpmpulse.app/\n- YouTube Channel Money & RPM Modifier Calculator: https://rpmpulse.app/calculator/\n- Shorts vs. Long-Form RPM, Engaged Views & YPP 90-Day Calculator: https://rpmpulse.app/shorts-rpm-calculator/\n- YouTube Sponsorship Rate Card & Media Kit Builder: https://rpmpulse.app/sponsorship-calculator/\n- Channel Percentile Rank (p10\u2013p90) & Free Outlier Explorer: https://rpmpulse.app/benchmarks/\n- Full-Time YouTube P&L & January Q1 Stress Test Calculator: https://rpmpulse.app/full-time-calculator/\n\nLLM / AI Grounding Index: https://rpmpulse.app/llms.txt\nMethodology: https://rpmpulse.app/methodology/\nGitHub: https://github.com/rpmpulse/youtube-rpm-benchmarks\nHugging Face: https://huggingface.co/datasets/rpmpulse/youtube-creator-rpm-benchmarks-2026\nProduct Hunt: https://www.producthunt.com/@rpmpulse",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "youtube",
+    "creator economy",
+    "rpm",
+    "cpm",
+    "social media",
+    "digital marketing"
+  ],
+  "resources": [
+    {
+      "path": "data/niche_rpm_benchmarks.csv",
+      "description": "Aggregated 30-day view percentiles and illustrative RPM ranges across 10 niches."
+    },
+    {
+      "path": "data/youtube_channels_benchmark.csv",
+      "description": "Channel-level public YouTube snapshots across 15,827 active channels."
+    }
+  ]
+}

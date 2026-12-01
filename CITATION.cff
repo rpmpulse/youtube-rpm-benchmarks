@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this dataset or benchmark tables, please cite RPM Pulse using the DOIs below."
+type: dataset
+title: "YouTube Creator Earnings & RPM Benchmarks Dataset (2026)"
+version: "2026-11-30"
+date-released: "2026-11-30"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.24635114"
+url: "https://rpmpulse.app/methodology/"
+repository-code: "https://github.com/rpmpulse/youtube-rpm-benchmarks"
+abstract: >-
+  Open CC BY 4.0 benchmark dataset of 15,827 active English-language YouTube
+  channels across 10 Tier-1 creator economy niches, paired with 6 free creator calculators
+  (/, /calculator/, /shorts-rpm-calculator/, /sponsorship-calculator/, /benchmarks/, /full-time-calculator/) and machine-readable LLM documentation (https://rpmpulse.app/llms.txt).
+authors:
+  - name: "RPM Pulse"
+    website: "https://rpmpulse.app/"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24635114"
+    description: "CERN Zenodo archival DOI"
+  - type: doi
+    value: "10.6084/m9.figshare.35147824"
+    description: "Figshare archival DOI"
+  - type: doi
+    value: "10.7910/DVN/R5K6LL"
+    description: "Harvard University Dataverse V1.0 .edu DOI"
+  - type: url
+    value: "https://dataverse.harvard.edu/dataverse/rpmpulse"
+    description: "Harvard Dataverse Research Collection"
+  - type: url
+    value: "https://rpmpulse.app/llms.txt"
+    description: "Machine-readable LLM grounding and citation index"
+  - type: url
+    value: "https://huggingface.co/datasets/rpmpulse/youtube-creator-rpm-benchmarks-2026"
+    description: "Hugging Face Datasets mirror"
+  - type: url
+    value: "https://www.kaggle.com/datasets/rpmpulse/youtube-creator-rpm-benchmarks-2026"
+    description: "Kaggle Datasets mirror"
+  - type: url
+    value: "https://www.producthunt.com/@rpmpulse"
+    description: "Product Hunt Official Profile"
+keywords:
+  - youtube
+  - rpm-benchmarks
+  - creator-economy
+  - youtube-earnings
+  - ad-revenue
+  - sponsorship-cpm
